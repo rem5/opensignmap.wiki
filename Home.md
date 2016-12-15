@@ -45,3 +45,4 @@ I think in a first time, giving ideas of implementations (maybe existing norm to
 ## Status of the project ?
 
 It's just the beginning !!! :construction:
+> status = brainstorming
