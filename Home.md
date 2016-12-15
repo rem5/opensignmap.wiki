@@ -40,7 +40,7 @@ With the same technic used for OpenStreetMap, or helped with methods such as Ope
 ## OK, How can I help ?
 
 Inspired ? 😄 
-I think in a first time, giving ideas of implementations (maybe existing norm to follow ?), and ideas of how to create, edit and generate a custom sign.
+I think in a first time, giving ideas of implementations (maybe existing norm to follow ?), and ideas of how to create, edit and generate a custom sign. Or everything you want !
 
 ## Status of the project ?
 
