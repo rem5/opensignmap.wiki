@@ -28,15 +28,14 @@ The OpenSign is a group of standard signs (modified or not) with custom location
 The editor can use fabricjs that can edit text and export it as SVG, look at <a href="http://fabricjs.com/test/misc/itext.html">editable text in SVG in a webpage</a>
 Via a webpage (canvas/fabricjs ?).
 
-## OK, How can I help ?
-
-I think in a first time, giving ideas of implementations (maybe existing norm to follow ?), and ideas of how to create, edit and generate a custom sign.
-
-
 ## Integration with Openstreetmap ?
 
 The OpenSign has a unique ID. This ID will be used as node attribute in OpenStreetMap.
 The OpenSign in OpenStreetMap could be a vector: one node for the reference location (with the ID attribute) and the second node just here to give thanks the vector the direction the sign face to.
+
+## OK, How can I help ?
+
+I think in a first time, giving ideas of implementations (maybe existing norm to follow ?), and ideas of how to create, edit and generate a custom sign.
 
 ## Status of the project ?
 
