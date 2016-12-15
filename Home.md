@@ -35,7 +35,7 @@ The OpenSign in OpenStreetMap could be a vector: one node for the reference loca
 
 ## OK, How can I help ?
 
-Inspired ? :simple_smile:
+Inspired ? 😄 
 I think in a first time, giving ideas of implementations (maybe existing norm to follow ?), and ideas of how to create, edit and generate a custom sign.
 
 ## Status of the project ?
