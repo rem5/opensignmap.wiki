@@ -33,6 +33,10 @@ Via a webpage (canvas/fabricjs ?).
 The OpenSign has a unique ID. This ID will be used as node attribute in OpenStreetMap.
 The OpenSign in OpenStreetMap could be a vector: one node for the reference location (with the ID attribute) and the second node just here to give thanks the vector the direction the sign face to.
 
+## How encode all the signs of the World ?
+
+With the same technic used for OpenStreetMap, or helped with methods such as OpenCV sign recognition. Many researches on that. We can imagine a bundle raspberrypi/webcam/gps/opencv but this is off topic.
+
 ## OK, How can I help ?
 
 Inspired ? 😄 
