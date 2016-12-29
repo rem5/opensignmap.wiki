@@ -1,7 +1,7 @@
 <https://en.wikipedia.org/wiki/List_of_public_signage_typefaces>
 
 <http://automatsvet.cz/traffic/>
-(personal use only)
+
 
 ## France
 
