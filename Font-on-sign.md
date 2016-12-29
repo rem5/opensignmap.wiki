@@ -10,7 +10,7 @@ This one:
 <https://en.wikipedia.org/wiki/Caract%C3%A8res>
 
 <http://fonts.simplythebest.net/font/367/caracteres-font.font>
-Or this one ?
+More details about this font (only in french ?):
 <https://fr.wikipedia.org/wiki/Mention_de_signalisation_routi%C3%A8re_en_France#Types_de_caract.C3.A8res>
 
 ### Vocabulary:
