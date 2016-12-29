@@ -1,5 +1,7 @@
 <https://en.wikipedia.org/wiki/List_of_public_signage_typefaces>
 
+<http://automatsvet.cz/traffic/>
+(personal use only)
 
 ## France
 
@@ -7,6 +9,7 @@
 This one:
 <https://en.wikipedia.org/wiki/Caract%C3%A8res>
 
+<http://fonts.simplythebest.net/font/367/caracteres-font.font>
 Or this one ?
 <https://fr.wikipedia.org/wiki/Mention_de_signalisation_routi%C3%A8re_en_France#Types_de_caract.C3.A8res>
 
