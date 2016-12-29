@@ -1,5 +1,7 @@
+## Main informations
+<https://en.wikipedia.org/wiki/Traffic_sign>
+### Fonts
 <https://en.wikipedia.org/wiki/List_of_public_signage_typefaces>
-
 <http://automatsvet.cz/traffic/>
 
 
@@ -19,4 +21,4 @@ More details about this font (only in french ?):
 
 ### Other informations
 Listing of existing traffic signs in France : <http://www.equipementsdelaroute.equipement.gouv.fr/IMG/pdf/Arrete1967_2annexe_vc20120402_cle03791b.pdf> 
-from <http://www.securite-routiere.gouv.fr/connaitre-les-regles/la-route-la-rue/la-signalisation-routiere>
+(from <http://www.securite-routiere.gouv.fr/connaitre-les-regles/la-route-la-rue/la-signalisation-routiere>)
