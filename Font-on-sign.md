@@ -18,4 +18,5 @@ More details about this font (only in french ?):
 <https://fr.wikipedia.org/wiki/Subjectile_(route)>
 
 ### Other informations
-<http://www.securite-routiere.gouv.fr/connaitre-les-regles/la-route-la-rue/la-signalisation-routiere>
+Listing of existing traffic signs in France : <http://www.equipementsdelaroute.equipement.gouv.fr/IMG/pdf/Arrete1967_2annexe_vc20120402_cle03791b.pdf> 
+from <http://www.securite-routiere.gouv.fr/connaitre-les-regles/la-route-la-rue/la-signalisation-routiere>
