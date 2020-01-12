@@ -7,3 +7,5 @@ use tensorflow2 ? (keras included)
 
 
 https://towardsdatascience.com/implementing-yolo-on-a-custom-dataset-20101473ce53
+
+https://www.arunponnusamy.com/preparing-custom-dataset-for-training-yolo-object-detector.html
