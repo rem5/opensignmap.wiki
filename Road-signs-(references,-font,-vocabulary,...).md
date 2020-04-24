@@ -14,6 +14,7 @@ https://wiki.openstreetmap.org/wiki/Relation:destination_sign
 
 https://github.com/k1wiosm/checkautopista2
 https://blog.mapbox.com/fast-traffic-sign-mapping-with-openstreetmap-and-mapillary-9914943460fc
+https://blog.mapillary.com/update/2016/09/27/semantic-segmentation-object-recognition.html
 
 ## France
 
