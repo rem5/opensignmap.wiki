@@ -13,6 +13,7 @@ https://wiki.openstreetmap.org/wiki/Relation:destination_sign
 ## Existing projects with OpenStreetMap:
 
 https://github.com/k1wiosm/checkautopista2
+https://blog.mapbox.com/fast-traffic-sign-mapping-with-openstreetmap-and-mapillary-9914943460fc
 
 ## France
 
