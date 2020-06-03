@@ -4,6 +4,8 @@
 <https://en.wikipedia.org/wiki/List_of_public_signage_typefaces>
 <http://automatsvet.cz/traffic/>
 
+## Sign references on highways in France (vectorization):
+<http://autorout.free.fr/2_Pdf/index.htm>
 
 ## Mapping advices with OpenStreetMap:
 
